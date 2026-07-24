@@ -1,0 +1,38 @@
+2026-07-22 20:36:54 [Information] ============Program Started============
+2026-07-22 20:36:56 [Information] =================Sign In=================
+2026-07-22 20:36:59 [Information] User tries to sign in: "admin"
+2026-07-22 20:37:22 [Information] User "admin" signed in successfully
+2026-07-22 20:37:22 [Information] User entered login: "admin"
+2026-07-22 20:37:26 [Warning] Invalid choice: 6
+2026-07-22 20:38:29 [Information] ============Program Started============
+2026-07-22 20:38:33 [Information] =================Sign In=================
+2026-07-22 20:38:36 [Information] User tries to sign in: "admin"
+2026-07-22 20:38:43 [Fatal] ~Critical  error:{ex}
+2026-07-22 20:38:46 [Information] =================Sign In=================
+2026-07-22 20:38:47 [Information] User tries to sign in: "admin"
+2026-07-22 20:38:54 [Information] User "admin" signed in successfully
+2026-07-22 20:38:54 [Information] User entered login: "admin"
+2026-07-22 20:39:21 [Information] ============Program Started============
+2026-07-22 20:39:22 [Information] =================Sign In=================
+2026-07-22 20:39:24 [Information] User tries to sign in: "admin"
+2026-07-22 20:39:30 [Information] User "admin" signed in successfully
+2026-07-22 20:39:30 [Information] User entered login: "admin"
+2026-07-22 20:42:20 [Information] ============Program Started============
+2026-07-22 20:42:22 [Information] =================Sign In=================
+2026-07-22 20:55:58 [Information] ============Program Started============
+2026-07-22 20:56:01 [Information] =================Sign In=================
+2026-07-22 21:22:55 [Information] ============Program Started============
+2026-07-22 21:22:57 [Information] =================Sign In=================
+2026-07-22 21:22:58 [Information] User tries to sign in: "admin"
+2026-07-22 21:23:04 [Information] User "admin" signed in successfully
+2026-07-22 21:23:04 [Information] User entered login: "admin"
+2026-07-22 21:53:02 [Information] ============Program Started============
+2026-07-22 21:53:04 [Information] =================Sign In=================
+2026-07-22 21:53:10 [Information] User tries to sign in: "admin"
+2026-07-22 21:53:16 [Information] User "admin" signed in successfully
+2026-07-22 21:53:16 [Information] User entered login: "admin"
+2026-07-22 21:56:33 [Information] ============Program Started============
+2026-07-22 21:56:35 [Information] =================Sign In=================
+2026-07-22 21:56:38 [Information] User tries to sign in: "admin"
+2026-07-22 21:56:44 [Information] User "admin" signed in successfully
+2026-07-22 21:56:44 [Information] User entered login: "admin"

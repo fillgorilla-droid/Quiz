@@ -1,0 +1,32 @@
+[
+  {
+    "BestScore": 0,
+    "Login": "cavad",
+    "Password": "228337",
+    "BirthDate": "04.04.2002"
+  },
+  {
+    "BestScore": 18,
+    "Login": "user1",
+    "Password": "123456",
+    "BirthDate": "11.11.2002"
+  },
+  {
+    "BestScore": 11,
+    "Login": "pipidastr",
+    "Password": "2255sm",
+    "BirthDate": "11.11.1940"
+  },
+  {
+    "BestScore": 0,
+    "Login": "wwwwwww",
+    "Password": "23345566",
+    "BirthDate": "11.11.2002"
+  },
+  {
+    "BestScore": 0,
+    "Login": "admin",
+    "Password": "1234567",
+    "BirthDate": "11.11.2002"
+  }
+]

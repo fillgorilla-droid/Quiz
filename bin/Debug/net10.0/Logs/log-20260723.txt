@@ -1,0 +1,129 @@
+2026-07-23 13:56:06 [Information] ============Program Started============
+2026-07-23 13:56:07 [Information] =================Sign In=================
+2026-07-23 13:56:10 [Information] User tries to sign in: "admin"
+2026-07-23 13:56:15 [Information] User "admin" signed in successfully
+2026-07-23 13:56:15 [Information] User entered login: "admin"
+2026-07-23 13:58:49 [Information] ============Program Started============
+2026-07-23 13:58:50 [Information] =================Sign In=================
+2026-07-23 13:58:52 [Information] User tries to sign in: "admin"
+2026-07-23 13:58:56 [Information] User "admin" signed in successfully
+2026-07-23 13:58:56 [Information] User entered login: "admin"
+2026-07-23 13:59:02 [Error] Invalid choice
+2026-07-23 14:09:00 [Information] ============Program Started============
+2026-07-23 14:09:15 [Information] =================Sign In=================
+2026-07-23 14:09:18 [Information] User tries to sign in: "admin"
+2026-07-23 14:09:26 [Information] User "admin" signed in successfully
+2026-07-23 14:09:26 [Information] User entered login: "admin"
+2026-07-23 14:09:29 [Information] User opened quiz menu
+2026-07-23 14:09:29 [Information] Quiz menu choice: 1
+2026-07-23 14:09:31 [Information] Math quiz started
+2026-07-23 14:10:18 [Information] Math quiz finished
+2026-07-23 14:13:42 [Information] ============Program Started============
+2026-07-23 14:13:43 [Information] =================Sign In=================
+2026-07-23 14:13:45 [Information] User tries to sign in: "admin"
+2026-07-23 14:13:49 [Information] User "admin" signed in successfully
+2026-07-23 14:13:49 [Information] User entered login: "admin"
+2026-07-23 14:40:23 [Information] ============Program Started============
+2026-07-23 14:40:27 [Information] =================Sign In=================
+2026-07-23 14:40:30 [Information] User tries to sign in: "admin"
+2026-07-23 14:40:41 [Information] ============Program Started============
+2026-07-23 14:40:42 [Information] =================Sign In=================
+2026-07-23 14:40:44 [Information] User tries to sign in: "admin"
+2026-07-23 14:40:51 [Information] User "admin" signed in successfully
+2026-07-23 14:40:51 [Information] User entered login: "admin"
+2026-07-23 16:56:04 [Information] ============Program Started============
+2026-07-23 16:56:05 [Information] =================Sign In=================
+2026-07-23 16:56:06 [Information] User tries to sign in: "admin"
+2026-07-23 16:56:10 [Information] User "admin" signed in successfully
+2026-07-23 16:56:10 [Information] User entered login: "admin"
+2026-07-23 16:57:22 [Information] ============Program Started============
+2026-07-23 16:57:24 [Information] =================Sign In=================
+2026-07-23 16:57:26 [Information] User tries to sign in: "admin"
+2026-07-23 16:57:32 [Information] User "admin" signed in successfully
+2026-07-23 16:57:32 [Information] User entered login: "admin"
+2026-07-23 16:57:35 [Information] User opened quiz menu
+2026-07-23 16:57:35 [Information] Quiz menu choice: 1
+2026-07-23 16:57:38 [Information] Math quiz started
+2026-07-23 17:03:20 [Information] ============Program Started============
+2026-07-23 17:03:22 [Information] =================Sign In=================
+2026-07-23 17:03:26 [Information] User tries to sign in: "admin"
+2026-07-23 17:03:36 [Information] ============Program Started============
+2026-07-23 17:03:46 [Information] =================Sign In=================
+2026-07-23 17:03:50 [Information] User tries to sign in: "admin"
+2026-07-23 17:04:01 [Information] ============Program Started============
+2026-07-23 17:04:03 [Information] =================Sign In=================
+2026-07-23 17:04:06 [Information] User tries to sign in: "admin"
+2026-07-23 17:04:11 [Information] User "admin" signed in successfully
+2026-07-23 17:04:11 [Information] User entered login: "admin"
+2026-07-23 17:04:17 [Information] User opened quiz menu
+2026-07-23 17:04:17 [Information] Quiz menu choice: 1
+2026-07-23 17:04:18 [Information] Math quiz started
+2026-07-23 17:04:58 [Information] Math quiz finished
+2026-07-23 17:05:57 [Information] ============Program Started============
+2026-07-23 17:06:00 [Information] =================Sign In=================
+2026-07-23 17:06:13 [Information] User tries to sign in: "admin"
+2026-07-23 17:06:19 [Information] User "admin" signed in successfully
+2026-07-23 17:06:19 [Information] User entered login: "admin"
+2026-07-23 17:06:22 [Information] User opened quiz menu
+2026-07-23 17:06:22 [Information] Quiz menu choice: 1
+2026-07-23 17:06:23 [Information] History quiz started
+2026-07-23 17:06:56 [Information] History quiz finished
+2026-07-23 17:20:34 [Information] ============Program Started============
+2026-07-23 17:20:35 [Information] =================Register user=================
+2026-07-23 17:20:58 [Fatal] ~Critical  error:System.ArgumentException: Date must be in format dd.MM.yyyy
+   at User.set_BirthDate(String value) in C:\Users\User\RiderProjects\ConsoleApp2\ConsoleApp2\Program.cs:line 528
+   at Program.<Main>$(String[] args) in C:\Users\User\RiderProjects\ConsoleApp2\ConsoleApp2\Program.cs:line 59
+2026-07-23 17:21:02 [Information] =================Register user=================
+2026-07-23 17:21:25 [Information] User "cavad" registered successfully
+2026-07-23 17:33:20 [Information] ============Program Started============
+2026-07-23 17:34:38 [Information] ============Program Started============
+2026-07-23 17:34:40 [Information] =================Sign In=================
+2026-07-23 17:34:44 [Information] User tries to sign in: "cavad"
+2026-07-23 17:34:52 [Information] User "cavad" signed in successfully
+2026-07-23 17:34:52 [Information] User entered login: "cavad"
+2026-07-23 18:37:37 [Information] ============Program Started============
+2026-07-23 18:37:39 [Information] =================Sign In=================
+2026-07-23 18:37:43 [Information] User tries to sign in: "admin"
+2026-07-23 18:38:49 [Information] ============Program Started============
+2026-07-23 18:38:51 [Information] =================Sign In=================
+2026-07-23 18:38:53 [Information] User tries to sign in: "admin"
+2026-07-23 18:38:59 [Information] User "admin" signed in successfully
+2026-07-23 18:38:59 [Information] User entered login: "admin"
+2026-07-23 18:43:02 [Information] ============Program Started============
+2026-07-23 18:43:04 [Information] =================Register user=================
+2026-07-23 18:43:16 [Information] User "user1" registered successfully
+2026-07-23 18:43:20 [Information] User opened quiz menu
+2026-07-23 18:43:20 [Information] Quiz menu choice: 1
+2026-07-23 18:43:22 [Information] Python quiz started
+2026-07-23 18:46:43 [Information] Python quiz finished
+2026-07-23 18:54:04 [Information] ============Program Started============
+2026-07-23 18:54:06 [Information] =================Register user=================
+2026-07-23 18:54:40 [Information] User "pipidastr" registered successfully
+2026-07-23 18:55:16 [Information] ============Program Started============
+2026-07-23 18:55:17 [Information] =================Sign In=================
+2026-07-23 18:55:28 [Information] User tries to sign in: "pipidastr"
+2026-07-23 18:55:34 [Information] User "pipidastr" signed in successfully
+2026-07-23 18:55:34 [Information] User entered login: "pipidastr"
+2026-07-23 18:55:36 [Information] User opened quiz menu
+2026-07-23 18:55:36 [Information] Quiz menu choice: 1
+2026-07-23 18:55:38 [Information] Math quiz started
+2026-07-23 19:01:12 [Information] Math quiz finished
+2026-07-23 19:01:42 [Information] User opened quiz menu
+2026-07-23 19:01:42 [Information] Quiz menu choice: 1
+2026-07-23 19:23:46 [Information] ============Program Started============
+2026-07-23 19:23:48 [Information] =================Sign In=================
+2026-07-23 19:23:56 [Information] User tries to sign in: "admin"
+2026-07-23 19:24:01 [Information] User "admin" signed in successfully
+2026-07-23 19:24:01 [Information] User entered login: "admin"
+2026-07-23 21:33:08 [Information] ============Program Started============
+2026-07-23 21:33:09 [Information] =================Sign In=================
+2026-07-23 21:33:12 [Information] User tries to sign in: "admin"
+2026-07-23 21:33:17 [Information] User "admin" signed in successfully
+2026-07-23 21:33:17 [Information] User entered login: "admin"
+2026-07-23 21:34:03 [Information] ============Program Finished============
+2026-07-23 21:34:06 [Information] ============Program Started============
+2026-07-23 21:34:08 [Information] =================Sign In=================
+2026-07-23 21:34:11 [Information] User tries to sign in: "admin"
+2026-07-23 21:34:15 [Information] User "admin" signed in successfully
+2026-07-23 21:34:15 [Information] User entered login: "admin"
+2026-07-23 21:34:37 [Error] Invalid choice

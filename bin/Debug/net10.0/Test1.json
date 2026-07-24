@@ -1,0 +1,17 @@
+[
+  {
+    "Login": "aydin",
+    "Password": "220202020",
+    "BirthDate": "11.11.2002"
+  },
+  {
+    "Login": "nadir",
+    "Password": "22093398",
+    "BirthDate": "11.11.2002"
+  },
+  {
+    "Login": "admin",
+    "Password": "148867",
+    "BirthDate": "11.11.2008"
+  }
+]

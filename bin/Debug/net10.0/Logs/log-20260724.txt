@@ -1,0 +1,95 @@
+2026-07-24 01:09:35 [Information] ============Program Started============
+2026-07-24 02:10:28 [Information] ============Program Started============
+2026-07-24 02:10:30 [Information] =================Sign In=================
+2026-07-24 02:10:32 [Information] User tries to sign in: "admin"
+2026-07-24 02:10:37 [Information] User "admin" signed in successfully
+2026-07-24 02:10:37 [Information] User entered login: "admin"
+2026-07-24 02:11:08 [Error] Invalid choice
+2026-07-24 02:27:44 [Information] ============Program Started============
+2026-07-24 02:27:49 [Information] =================Sign In=================
+2026-07-24 02:27:54 [Information] User tries to sign in: "admin"
+2026-07-24 02:28:00 [Information] User "admin" signed in successfully
+2026-07-24 02:28:00 [Information] User entered login: "admin"
+2026-07-24 02:32:02 [Error] Invalid choice
+2026-07-24 02:34:30 [Information] ============Program Started============
+2026-07-24 02:34:32 [Information] =================Sign In=================
+2026-07-24 02:34:34 [Information] User tries to sign in: "admin"
+2026-07-24 02:34:39 [Information] User "admin" signed in successfully
+2026-07-24 02:34:39 [Information] User entered login: "admin"
+2026-07-24 02:51:58 [Information] ============Program Started============
+2026-07-24 02:53:10 [Information] ============Program Started============
+2026-07-24 02:53:11 [Information] =================Sign In=================
+2026-07-24 02:53:13 [Information] User tries to sign in: "admin"
+2026-07-24 02:53:17 [Information] User "admin" signed in successfully
+2026-07-24 02:53:17 [Information] User entered login: "admin"
+2026-07-24 03:13:52 [Information] ============Program Started============
+2026-07-24 03:13:54 [Information] =================Register user=================
+2026-07-24 03:13:56 [Fatal] ~Critical  error:System.ArgumentException: Login must have at least 4 characters
+   at User.set_Login(String value) in C:\Users\User\RiderProjects\ConsoleApp2\ConsoleApp2\Program.cs:line 673
+   at Program.<Main>$(String[] args) in C:\Users\User\RiderProjects\ConsoleApp2\ConsoleApp2\Program.cs:line 48
+2026-07-24 03:13:58 [Information] =================Register user=================
+2026-07-24 03:14:05 [Information] User "wwwwwww" registered successfully
+2026-07-24 03:18:05 [Information] ============Program Started============
+2026-07-24 03:18:06 [Information] =================Register user=================
+2026-07-24 03:18:15 [Information] User "admin" registered successfully
+2026-07-24 03:18:17 [Information] User opened quiz menu
+2026-07-24 03:18:17 [Information] Quiz menu choice: 1
+2026-07-24 03:18:18 [Information] History quiz started
+2026-07-24 03:39:03 [Information] ============Program Started============
+2026-07-24 03:39:04 [Information] =================Register user=================
+2026-07-24 03:39:06 [Warning] Registration failed. Login "admin" already exists
+2026-07-24 03:39:08 [Information] =================Register user=================
+2026-07-24 03:39:11 [Warning] Registration failed. Login "admin" already exists
+2026-07-24 03:39:12 [Information] =================Sign In=================
+2026-07-24 03:39:13 [Information] User tries to sign in: "admin"
+2026-07-24 03:39:18 [Information] User "admin" signed in successfully
+2026-07-24 03:39:18 [Information] User entered login: "admin"
+2026-07-24 03:39:20 [Information] =================MY QUIZ=======================
+2026-07-24 03:57:13 [Information] ============Program Started============
+2026-07-24 03:57:15 [Information] =================Sign In=================
+2026-07-24 03:57:17 [Information] User tries to sign in: "admin"
+2026-07-24 03:57:24 [Information] User "admin" signed in successfully
+2026-07-24 03:57:24 [Information] User entered login: "admin"
+2026-07-24 03:57:26 [Information] User opened quiz menu
+2026-07-24 03:57:26 [Information] Quiz menu choice: 1
+2026-07-24 03:58:47 [Information] ============Program Started============
+2026-07-24 03:58:48 [Information] =================Sign In=================
+2026-07-24 03:58:50 [Information] User tries to sign in: "admin"
+2026-07-24 03:59:05 [Information] User "admin" signed in successfully
+2026-07-24 03:59:05 [Information] User entered login: "admin"
+2026-07-24 03:59:07 [Information] User opened quiz menu
+2026-07-24 03:59:07 [Information] Quiz menu choice: 1
+2026-07-24 03:59:08 [Information] ===================Random quiz started===================
+2026-07-24 04:01:03 [Information] ============Program Started============
+2026-07-24 04:01:04 [Information] =================Sign In=================
+2026-07-24 04:01:06 [Information] User tries to sign in: "admin"
+2026-07-24 04:01:12 [Information] User "admin" signed in successfully
+2026-07-24 04:01:12 [Information] User entered login: "admin"
+2026-07-24 04:01:51 [Information] ============Program Started============
+2026-07-24 04:01:53 [Information] =================Sign In=================
+2026-07-24 04:01:55 [Information] User tries to sign in: "frtgretbr"
+2026-07-24 04:02:00 [Information] User "frtgretbr" signed in successfully
+2026-07-24 04:02:00 [Information] User entered login: "frtgretbr"
+2026-07-24 04:05:03 [Information] ============Program Started============
+2026-07-24 04:05:05 [Information] =================Sign In=================
+2026-07-24 04:05:08 [Information] User tries to sign in: "ervev"
+2026-07-24 04:05:13 [Warning] Failed login attempt: "ervev"
+2026-07-24 04:05:18 [Error] Invalid choice
+2026-07-24 04:07:04 [Information] ============Program Started============
+2026-07-24 04:07:05 [Information] =================Register user=================
+2026-07-24 04:07:19 [Information] User "kapibara" registered successfully
+2026-07-24 04:07:25 [Information] ============Program Started============
+2026-07-24 04:07:27 [Information] =================Sign In=================
+2026-07-24 04:07:37 [Information] ============Program Started============
+2026-07-24 04:07:39 [Information] =================Register user=================
+2026-07-24 04:07:41 [Warning] Registration failed. Login "kapibara" already exists
+2026-07-24 04:07:47 [Information] ============Program Started============
+2026-07-24 04:07:48 [Information] =================Register user=================
+2026-07-24 04:07:59 [Information] User "kapibara1" registered successfully
+2026-07-24 04:08:04 [Information] ============Program Finished============
+2026-07-24 04:08:07 [Information] ============Program Started============
+2026-07-24 04:08:08 [Information] =================Sign In=================
+2026-07-24 04:08:15 [Information] User tries to sign in: "kapibara1"
+2026-07-24 04:08:21 [Information] User "kapibara1" signed in successfully
+2026-07-24 04:08:24 [Information] ===============RESULTS===============
+2026-07-24 04:08:24 [Information] =================RESULTS CASE ENDED====================
